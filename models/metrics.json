@@ -1,6 +1,6 @@
 {
   "model": "lstm",
-  "run_id": "3989b75e60cc478384d4aeeef1926f34",
+  "run_id": "58d27410a5a24a9094e7637f41f46378",
   "experiment_id": "0",
   "accuracy": 0.4603174603174603,
   "precision": 0.43859649122807015,
