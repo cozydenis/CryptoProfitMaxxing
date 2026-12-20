@@ -1,22 +1,22 @@
 {
   "model": "lstm",
-  "run_id": "cb718c34f45d4d30b76a6fcd4d1b657a",
+  "run_id": "de031d7ad25a44b89e5ef2867af839bf",
   "experiment_id": "0",
-  "accuracy": 0.4444444444444444,
-  "precision": 0.42857142857142855,
-  "recall": 0.75,
-  "f1": 0.5454545454545454,
+  "accuracy": 0.5079365079365079,
+  "precision": 0.46875,
+  "recall": 0.5172413793103449,
+  "f1": 0.4918032786885246,
   "n_test": 63,
-  "positive_rate_test": 0.4444444444444444,
+  "positive_rate_test": 0.4603174603174603,
   "confusion_matrix": [
     [
-      7,
-      28
+      17,
+      17
     ],
     [
-      7,
-      21
+      14,
+      15
     ]
   ],
-  "roc_auc": 0.5163265306122449
+  "roc_auc": 0.5182555780933062
 }
