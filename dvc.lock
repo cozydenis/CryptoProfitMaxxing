@@ -24,15 +24,15 @@ stages:
     outs:
     - path: data/raw/btc_usd.csv
       hash: md5
-      md5: 102f03e2caf265e67617d294902adaa3
-      size: 22784
+      md5: b37c48f86505de42d47316df8e81e523
+      size: 22787
   featurize:
     cmd: python scripts/featurize.py
     deps:
     - path: data/raw/btc_usd.csv
       hash: md5
-      md5: 102f03e2caf265e67617d294902adaa3
-      size: 22784
+      md5: b37c48f86505de42d47316df8e81e523
+      size: 22787
     - path: scripts/featurize.py
       hash: md5
       md5: 7b204566c425504fcb5ac384d34c4cb4
@@ -57,5 +57,5 @@ stages:
     outs:
     - path: data/processed/features.csv
       hash: md5
-      md5: b501af0ad6a1aa5ef52b42b703787a7d
-      size: 85315
+      md5: 9dc94c2252b4564002919416ce9d6dd3
+      size: 85313
