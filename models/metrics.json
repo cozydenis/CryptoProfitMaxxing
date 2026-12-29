@@ -1,6 +1,6 @@
 {
   "model": "lstm",
-  "run_id": "8cab026bd8fb446fb38f5a9539094a04",
+  "run_id": "38cc53cb1dab4d6086cca647269ccdc4",
   "experiment_id": "0",
   "accuracy": 0.5238095238095238,
   "precision": 0.48148148148148145,
@@ -18,5 +18,5 @@
       13
     ]
   ],
-  "roc_auc": 0.5202839756592292
+  "roc_auc": 0.5040567951318459
 }
